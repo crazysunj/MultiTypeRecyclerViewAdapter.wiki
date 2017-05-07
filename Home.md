@@ -2,7 +2,7 @@ Welcome to the MultiTypeRecyclerViewAdapter wiki!
 
 ## 1.2.0
 
-[减少30%工作量的AdapterHelper](1)
+[减少30%工作量的AdapterHelper](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/wiki/%E5%87%8F%E5%B0%9130%25%E5%B7%A5%E4%BD%9C%E9%87%8F%E7%9A%84AdapterHelper)
 
 ## 1.1.0
 
