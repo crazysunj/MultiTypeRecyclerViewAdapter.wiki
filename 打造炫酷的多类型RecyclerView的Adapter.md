@@ -6,13 +6,13 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;先给大家欣赏几张优美的动态图，网差的朋友赶紧把demo下载下来，运行运行，看看效果。
 
-![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/multi1.gif)
+![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/GIF_20170330_165026.gif)
 
-![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/multi2.gif)
+![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/GIF_20170330_170450.gif)
 
-![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/multi3.gif)
+![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/GIF_20170330_171326.gif)
 
-![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/multi4.gif)
+![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/GIF_20170330_172021.gif)
 
 欣赏了优美的动态图，我们来看看几个比较重要的集合
 
