@@ -1,6 +1,8 @@
+版本介绍
+
 ## 1.3.0
 
-[优雅地刷新RecyclerView](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/wiki/%E4%BC%98%E9%9B%85%E5%9C%B0%E5%88%B7%E6%96%B0RecyclerView)Welcome to the MultiTypeRecyclerViewAdapter wiki!
+[优雅地刷新RecyclerView](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/wiki/%E4%BC%98%E9%9B%85%E5%9C%B0%E5%88%B7%E6%96%B0RecyclerView)
 
 ## 1.2.0
 
