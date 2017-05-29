@@ -1,5 +1,8 @@
 版本介绍
 
+# 1.4.0[优雅地刷新RecyclerView(1.4.0)](http://crazysunj.com/2017/05/29/%E4%BC%98%E9%9B%85%E5%9C%B0%E5%88%B7%E6%96%B0RecyclerView%EF%BC%881-4-0%EF%BC%89/)
+
+
 ## 1.3.0
 
 [优雅地刷新RecyclerView](http://crazysunj.com/2017/05/18/%E4%BC%98%E9%9B%85%E5%9C%B0%E5%88%B7%E6%96%B0RecyclerView/)
