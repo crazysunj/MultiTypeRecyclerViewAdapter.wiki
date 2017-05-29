@@ -11,16 +11,16 @@
 
 ## 效果
 ### Rx线性排布
-![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/adapterHelper1.gif)
+![](https://github.com/crazysunj/crazysunj.github.io/blob/master/img/adapterHelper1.gif)
 
 ### 一般线性排布
-![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/adapterHelper2.gif)
+![](https://github.com/crazysunj/crazysunj.github.io/blob/master/img/adapterHelper2.gif)
 
 ### 方格排布
-![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/adapterHelper3.gif)
+![](https://github.com/crazysunj/crazysunj.github.io/blob/master/img/adapterHelper3.gif)
 
 ### 关键字高亮
-![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/adapterHelper4.gif)
+![](https://github.com/crazysunj/crazysunj.github.io/blob/master/img/adapterHelper4.gif)
 
 ## 解析
 ### 与Adapter为组合关系
