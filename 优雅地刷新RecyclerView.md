@@ -15,19 +15,19 @@
 
 ## 效果
 ### 线性排布
-![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/adapterHelper1.gif)
+![](https://github.com/crazysunj/crazysunj.github.io/blob/master/img/adapterHelper1.gif)
 
 ### 方格排布
-![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/adapterHelper3.gif)
+![](https://github.com/crazysunj/crazysunj.github.io/blob/master/img/adapterHelper3.gif)
 
 ### 关键字高亮
-![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/adapterHelper4.gif)
+![](https://github.com/crazysunj/crazysunj.github.io/blob/master/img/adapterHelper4.gif)
 
 ### 刷新错误页面
-![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/adapterHelper5.gif)
+![](https://github.com/crazysunj/crazysunj.github.io/blob/master/img/adapterHelper5.gif)
 
 ### 高频率刷新
-![](https://github.com/crazysunj/MultiTypeRecyclerViewAdapter/blob/master/img/adapterHelper6.gif)
+![](https://github.com/crazysunj/crazysunj.github.io/blob/master/img/adapterHelper6.gif)
 
 ## 更新内容
 * 支持刷新type错误页面(可自定义)
