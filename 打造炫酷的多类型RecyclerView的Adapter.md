@@ -6,13 +6,13 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;先给大家欣赏几张优美的动态图，网差的朋友赶紧把demo下载下来，运行运行，看看效果。
 
-![](http://crazysunj.com/img/multi1.gif)
+![](https://github.com/crazysunj/crazysunj.github.io/blob/master/img/multi1.gif)
 
-![](http://crazysunj.com/img/multi2.gif)
+![](https://github.com/crazysunj/crazysunj.github.io/blob/master/img/multi2.gif)
 
-![](http://crazysunj.com/img/multi3.gif)
+![](https://github.com/crazysunj/crazysunj.github.io/blob/master/img/multi3.gif)
 
-![](http://crazysunj.com/img/multi4.gif)
+![](https://github.com/crazysunj/crazysunj.github.io/blob/master/img/multi4.gif)
 
 欣赏了优美的动态图，我们来看看几个比较重要的集合
 
